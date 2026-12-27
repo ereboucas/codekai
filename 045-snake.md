@@ -1,4 +1,4 @@
-35. Write a snake game. The snake moves continuously and the user controls its direction with the arrow keys.
+45. Write a snake game. The snake moves continuously and the user controls its direction with the arrow keys.
 Each time it eats the food it grows and new food appears at a random empty place. The game ends when the snake
 hits the border or itself. For example
 ```

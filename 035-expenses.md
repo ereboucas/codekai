@@ -1,4 +1,4 @@
-25. Write a program that reads a file of expenses, where each line has a category and an amount
+35. Write a program that reads a file of expenses, where each line has a category and an amount
 separated by a comma, and prints the total of each category and the grand total.
 For example, for a file with the contents
 ```

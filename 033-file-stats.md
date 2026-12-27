@@ -1,4 +1,4 @@
-23. Write a program that asks for a file name and prints the number of lines, words and characters
+33. Write a program that asks for a file name and prints the number of lines, words and characters
 in the file (line breaks count as characters). For example, for a file with the contents
 ```
 Roses are red
