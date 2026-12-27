@@ -1,4 +1,4 @@
-33. Write a program that clears the screen and shows a menu where the user moves the selection with the up and
+43. Write a program that clears the screen and shows a menu where the user moves the selection with the up and
 down arrow keys and chooses an option by pressing ENTER. The selected option must be highlighted.
 For example
 ```

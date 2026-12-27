@@ -1,4 +1,4 @@
-24. Write a program that receives a word and a file name as command line arguments and prints only
+34. Write a program that receives a word and a file name as command line arguments and prints only
 the lines containing that word, with their line numbers. Upper and lower case should be treated as equal.
 If any argument is missing, print a message explaining how to use the program.
 
