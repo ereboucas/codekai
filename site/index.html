@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeKAI: programming exercises for any language</title>
+<meta name="description" content="{{total}} programming exercises of increasing difficulty, to get fluent in any programming language you choose.">
+<meta property="og:title" content="CodeKAI">
+<meta property="og:description" content="{{total}} programming exercises to get fluent in any language.">
+<meta name="theme-color" content="#080b24">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,300..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>{{logo}}</h1>
+  <p class="motto">Think first. Code simple. No errors.</p>
+  <p class="lead">{{total}} exercises to get fluent in any programming language you choose, from printing Hello World to testing a game that depends on luck.</p>
+  <p class="actions"><a class="button" href="#e001">Start with exercise 001</a> <a href="https://github.com/ereboucas/codekai">View on GitHub</a></p>
+  <nav aria-label="Topics"><ol class="topics">
+{{nav}}
+  </ol></nav>
+</header>
+
+<main>
+<section id="first-programs">
+  <div class="intro">
+    <h2>First programs</h2>
+    <p>Ask for something, decide, repeat, print. These eight cover input, output, conditions and loops, which is most of what a program does.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-greet">
+      <div class="controls"><label>What is your name? <input type="text" value="Ada" maxlength="24" autocomplete="off" spellcheck="false"></label></div>
+      <pre aria-live="polite"></pre>
+    </div>
+{{list 001-008}}
+  </div>
+</section>
+
+<section id="numbers-and-text">
+  <div class="intro">
+    <h2>Numbers and text</h2>
+    <p>Loops inside loops, and strings taken apart letter by letter. ROT13 moves each letter 13 places, so encrypting twice brings the message back.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-rot13">
+      <div class="controls"><label>Message <input type="text" value="HELLO WORLD" maxlength="40" autocomplete="off" spellcheck="false"></label></div>
+      <pre aria-live="polite"></pre>
+    </div>
+{{list 009-021}}
+  </div>
+</section>
+
+<section id="drawing">
+  <div class="intro">
+    <h2>Drawing</h2>
+    <p>A screen of characters and a bit of geometry. Each shape comes down to one question: which positions get a star?</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-draw">
+      <div class="controls">
+        <label>Shape <select></select></label>
+        <label>Size <input type="range" min="0" step="1"> <output></output></label>
+      </div>
+      <pre class="canvas"></pre>
+    </div>
+{{list 022-031}}
+  </div>
+</section>
+
+<section id="files">
+  <div class="intro">
+    <h2>Files</h2>
+    <p>Programs that remember. Read, search, total up and write files, without crashing when one is missing.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-search">
+      <div class="controls"><label>Search poem.txt for <input type="text" value="red" maxlength="20" autocomplete="off" spellcheck="false"></label></div>
+      <pre aria-live="polite"></pre>
+    </div>
+{{list 032-039}}
+  </div>
+</section>
+
+<section id="terminal">
+  <div class="intro">
+    <h2>Terminal</h2>
+    <p>Colors, cursor control and keys that respond at once. It starts with a countdown and ends with a snake game, like this one.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-snake">
+      <div class="controls"><button type="button" class="play">Play</button><span class="hint">Move with the arrow keys</span></div>
+      <pre class="canvas" aria-label="Snake game board"></pre>
+      <div class="pad" aria-label="Snake direction">
+        <button type="button" data-dir="ArrowLeft" aria-label="Left">←</button>
+        <button type="button" data-dir="ArrowUp" aria-label="Up">↑</button>
+        <button type="button" data-dir="ArrowDown" aria-label="Down">↓</button>
+        <button type="button" data-dir="ArrowRight" aria-label="Right">→</button>
+      </div>
+    </div>
+{{list 040-045}}
+  </div>
+</section>
+
+<section id="money">
+  <div class="intro">
+    <h2>Money</h2>
+    <p>Cents that vanish, bills that don’t add up, interest hidden in installments. Add some dimes and watch the float drift.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-dimes">
+      <div class="controls"><label>Dimes <input type="range" min="1" max="30" value="10"> <output></output></label></div>
+      <pre></pre>
+    </div>
+{{list 046-057}}
+  </div>
+</section>
+
+<section id="functions-and-data">
+  <div class="intro">
+    <h2>Functions and data</h2>
+    <p>Split a problem into functions, then give it the right structure: a list or a dictionary. The Tower of Hanoi needs a function that calls itself.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-hanoi">
+      <div class="controls">
+        <label>Disks <input type="range" min="2" max="6" value="4"> <output></output></label>
+        <button type="button" class="play">Solve</button>
+      </div>
+      <pre class="canvas"></pre>
+    </div>
+{{list 058-068}}
+  </div>
+</section>
+
+<section id="tests">
+  <div class="intro">
+    <h2>Tests</h2>
+    <p>Let the computer check your work. Remove a rule from the leap year function and see which test notices.</p>
+  </div>
+  <div class="content">
+    <div class="demo" id="demo-tests">
+      <div class="controls">
+        <label><input type="checkbox" name="hundred" checked> except years divisible by 100</label>
+        <label><input type="checkbox" name="fourhundred" checked> unless divisible by 400</label>
+      </div>
+      <pre aria-live="polite"></pre>
+    </div>
+{{list 069-073}}
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="intro"><h2>How to use it</h2></div>
+  <div class="content">
+    <p>CodeKAI was made for coaching, where an experienced programmer gives tips and motivation to a beginner. It also works on your own, when you are learning a new language.</p>
+    <p>Pick a language and go in order. The exercises get harder step by step, until you are able to think in code.</p>
+    <p class="by">Eduardo Rebouças “Reb”, since 2021. <a href="https://github.com/ereboucas/codekai">github.com/ereboucas/codekai</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
