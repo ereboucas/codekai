@@ -19,6 +19,8 @@ It is a material made for coaching where an experienced programmer can provide
 tips and motivation to a newbie. It may also be helpful for someone trying to learn
 a new programming language.
 
+Read the exercises online at https://ereboucas.github.io/codekai/
+
 --
 Eduardo Rebouças "Reb"
 February 2021
